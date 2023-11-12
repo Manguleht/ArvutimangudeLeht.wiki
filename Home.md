@@ -1,1 +1,1 @@
-Wiki
+Arvutimängude hinnangute lehe viki
