@@ -1,6 +1,6 @@
 # Arvutimängude lehe wiki
 
-Veebileht tutvustab kolme tuntud arvutimängu, milleks on Minesweeper, Doom ja Solitaire. Anname kasutajale informatsiooni natukene nende mängude olemustest ja eesmärkidest.
+Veebileht tutvustab kolme tuntud arvutimängu, milleks on Minesweeper, Doom ja Solitaire. See annab kasutajale väikese ülevaate nende mängude olemustest ja eesmärkidest.
 
 Tiimi moodustasid Oskar Männik, Kevin Näälik ja Oliver Ney.
 
