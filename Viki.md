@@ -1,1 +1,0 @@
-Arvutimängude hinnangute lehe viki
