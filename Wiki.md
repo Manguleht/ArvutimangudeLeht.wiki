@@ -1,1 +1,1 @@
-Arvutimängude hinnangute lehe wiki
+# Arvutimängude hinnangute lehe wiki
